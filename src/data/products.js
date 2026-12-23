@@ -1,0 +1,51 @@
+
+export const initialProducts = [
+  {
+    id: 1,
+    name: "Ordinateur portable",
+    category: "Informatique",
+    price: 450000,
+    stock: 12,
+    emoji: "💻",
+  },
+  {
+    id: 2,
+    name: "Smartphone",
+    category: "Téléphonie",
+    price: 250000,
+    stock: 18,
+    emoji: "📱",
+  },
+  {
+    id: 3,
+    name: "Casque Bluetooth",
+    category: "Accessoires",
+    price: 75000,
+    stock: 25,
+    emoji: "🎧",
+  },
+  {
+    id: 4,
+    name: "Montre connectée",
+    category: "Accessoires",
+    price: 120000,
+    stock: 15,
+    emoji: "⌚",
+  },
+  {
+    id: 5,
+    name: "Powerbank 20000mAh",
+    category: "Accessoires",
+    price: 45000,
+    stock: 30,
+    emoji: "🔋",
+  },
+  {
+    id: 6,
+    name: "Écouteurs sans fil",
+    category: "Accessoires",
+    price: 60000,
+    stock: 20,
+    emoji: "🎵",
+  },
+];
